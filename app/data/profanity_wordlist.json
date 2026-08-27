@@ -1,0 +1,61 @@
+{
+  "profanity": {
+    "en": [
+      "idiot",
+      "stupid",
+      "shut up",
+      "moron",
+      "dumb",
+      "loser",
+      "trash",
+      "garbage",
+      "useless",
+      "pathetic"
+    ],
+    "hinglish": [
+      "bakwas",
+      "bekar",
+      "bewakoof",
+      "chutiya",
+      "harami",
+      "kamina",
+      "kaminey",
+      "faltu",
+      "nikamma",
+      "ghatiya",
+      "bewakoofi",
+      "nalayak",
+      "chapri",
+      "chutiyapa"
+    ]
+  },
+  "harassment": {
+    "en": [
+      "kill yourself",
+      "kys",
+      "you deserve to die",
+      "i will find you",
+      "i know where you live"
+    ],
+    "hinglish": [
+      "teri maa",
+      "teri behen",
+      "aukat dikhau",
+      "dekh lunga",
+      "jaan se maar"
+    ]
+  },
+  "spam_keywords": [
+    "click here",
+    "free prize",
+    "limited offer",
+    "act now",
+    "subscribe now",
+    "earn money fast",
+    "work from home guaranteed",
+    "100% free",
+    "claim your reward",
+    "cashback offer"
+  ],
+  "url_pattern": "https?://[^\\s]+|www\\.[^\\s]+"
+}
